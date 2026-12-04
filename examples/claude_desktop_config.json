@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "bestprintondemand": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://bestprintondemand.co/mcp"
+      ]
+    }
+  }
+}
