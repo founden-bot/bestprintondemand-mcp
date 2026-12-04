@@ -60,3 +60,21 @@ Browse the live tool schemas, check the connector quality score, or test live qu
 ## License
 
 MIT for client configuration and documentation in this repository. Public pricing dataset snapshots are published under CC BY 4.0 at https://bestprintondemand.co/data.
+
+## Discovery & Standards
+
+- **SEP-1649 MCP Server Card:** `https://bestprintondemand.co/.well-known/mcp/server-card.json`
+- **A2A Agent Card:** `https://bestprintondemand.co/.well-known/agent-card.json`
+- **OpenAPI 3.1 Spec:** `https://bestprintondemand.co/openapi.json`
+- **LLMs Index:** `https://bestprintondemand.co/llms.txt`
+- **Full JSON Dataset:** `https://bestprintondemand.co/data.json`
+
+## Live Cost & Margin Guides
+
+- [Printify vs Gelato (Live US Costs & Margins)](https://bestprintondemand.co/blog/printify-vs-gelato)
+- [Printful vs Gelato (Live US Costs & Margins)](https://bestprintondemand.co/blog/printful-vs-gelato)
+- [Tapstitch Review & Los Angeles Pricing](https://bestprintondemand.co/blog/tapstitch-review-and-pricing)
+- [CustomCat vs Printify (Mugs & Pro vs Premium)](https://bestprintondemand.co/blog/customcat-vs-printify)
+- [Print-on-Demand Profit Margins (Etsy, Shopify & TikTok Shop)](https://bestprintondemand.co/blog/print-on-demand-profit-margins)
+- [TikTok Shop Print on Demand Hub](https://bestprintondemand.co/tiktok-shop-print-on-demand)
+- [Print-on-Demand Discount Codes & Verified Savings](https://bestprintondemand.co/print-on-demand-discounts)
