@@ -105,3 +105,8 @@ MIT for client configuration and documentation in this repository. Public pricin
 - [Best Print on Demand for Fitness, Gym & Activewear](https://bestprintondemand.co/blog/best-print-on-demand-for-fitness-and-activewear)
 - [Best Print on Demand for Baby, Kids & Family Matching Apparel](https://bestprintondemand.co/blog/best-print-on-demand-for-baby-and-kids)
 - [Best Print on Demand for Pet Products & Custom Pet Portraits](https://bestprintondemand.co/blog/best-print-on-demand-for-pet-products)
+- [Gooten vs Printify & Printful (Live US Costs & Alternatives)](https://bestprintondemand.co/blog/gooten-vs-printify-and-printful)
+- [SPOD (Spreadconnect) vs Printify & Printful](https://bestprintondemand.co/blog/spod-spreadconnect-vs-printify-and-printful)
+- [Printify Promo Code & Premium Discount Guide](https://bestprintondemand.co/blog/printify-promo-code-and-discounts)
+- [Printful Promo Code, Sample Discount & Growth Guide](https://bestprintondemand.co/blog/printful-promo-code-and-discounts)
+- [Gelato Promo Code & 30% First-Sample Discount Guide](https://bestprintondemand.co/blog/gelato-promo-code-and-sample-discount)
