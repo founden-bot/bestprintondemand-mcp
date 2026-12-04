@@ -82,3 +82,4 @@ MIT for client configuration and documentation in this repository. Public pricin
 - [Best Print on Demand for Beginners ($0/Month Playbook)](https://bestprintondemand.co/blog/best-print-on-demand-for-beginners)
 - [Best Print on Demand for WooCommerce, Wix & Squarespace](https://bestprintondemand.co/blog/print-on-demand-for-woocommerce-and-wix)
 - [Best Print on Demand for Embroidery & All-Over Print (AOP)](https://bestprintondemand.co/blog/best-print-on-demand-for-all-over-print-and-embroidery)
+- [Interactive Print-on-Demand Profit Calculator (17 Products x 7 Channels)](https://bestprintondemand.co/print-on-demand-profit-calculator)
