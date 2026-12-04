@@ -92,3 +92,13 @@ MIT for client configuration and documentation in this repository. Public pricin
 - [Printify Premium vs Printful Growth (Breakeven Math)](https://bestprintondemand.co/blog/printify-premium-vs-printful-growth)
 - [Best Print on Demand for UK & Europe (VAT & GPSR)](https://bestprintondemand.co/blog/best-print-on-demand-for-uk-and-europe)
 - [Best Print on Demand for Canada & Australia (Local Fulfillment)](https://bestprintondemand.co/blog/best-print-on-demand-for-canada-and-australia)
+
+### Interactive Calculators, Discovery Manifests & More Guides
+
+- [Interactive Print-on-Demand Profit Calculator (17 SKUs x 7 Channels)](https://bestprintondemand.co/print-on-demand-profit-calculator)
+- [Verified POD Discounts & Interactive Paid Plan Breakeven Calculator](https://bestprintondemand.co/print-on-demand-discounts)
+- [Standard MCP Discovery Manifest (`/.well-known/mcp.json`)](https://bestprintondemand.co/.well-known/mcp.json)
+- [Best Print on Demand for Comfort Colors 1717 & Streetwear](https://bestprintondemand.co/blog/best-print-on-demand-for-comfort-colors-and-streetwear)
+- [Best Print on Demand for Creators, YouTubers & Merch](https://bestprintondemand.co/blog/best-print-on-demand-for-creators-and-merch)
+- [Best Eco-Friendly & Sustainable Print on Demand](https://bestprintondemand.co/blog/best-print-on-demand-for-eco-friendly-apparel)
+- [Best Print on Demand for Personalized Gifts (Etsy & Shopify)](https://bestprintondemand.co/blog/best-print-on-demand-for-personalized-gifts)
