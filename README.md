@@ -121,3 +121,7 @@ MIT for client configuration and documentation in this repository. Public pricin
 - [Apliiq vs Tapstitch & Printful (Private-Label Streetwear)](https://bestprintondemand.co/blog/apliiq-vs-tapstitch-and-printful)
 - [Awkward Styles vs Printify & Printful](https://bestprintondemand.co/blog/awkward-styles-vs-printify-and-printful)
 - [Best ShineOn Alternatives for Personalized Gifts](https://bestprintondemand.co/blog/shineon-alternatives-print-on-demand)
+- [Etsy Offsite Ads Print-on-Demand Profit Guide (15% & 12% Math)](https://bestprintondemand.co/blog/etsy-offsite-ads-print-on-demand-profit)
+- [Printify Pop-Up Store Review ($0/Month Storefront)](https://bestprintondemand.co/blog/printify-pop-up-store-review)
+- [Print-on-Demand Shipping Times Compared](https://bestprintondemand.co/blog/print-on-demand-shipping-times-compared)
+- [How to Price Print-on-Demand T-Shirts & Hoodies](https://bestprintondemand.co/blog/how-to-price-print-on-demand-t-shirts-and-hoodies)
