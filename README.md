@@ -125,3 +125,6 @@ MIT for client configuration and documentation in this repository. Public pricin
 - [Printify Pop-Up Store Review ($0/Month Storefront)](https://bestprintondemand.co/blog/printify-pop-up-store-review)
 - [Print-on-Demand Shipping Times Compared](https://bestprintondemand.co/blog/print-on-demand-shipping-times-compared)
 - [How to Price Print-on-Demand T-Shirts & Hoodies](https://bestprintondemand.co/blog/how-to-price-print-on-demand-t-shirts-and-hoodies)
+- [Print-on-Demand Sample Orders Compared (Gelato 30% Off & Tapstitch 10% + $20)](https://bestprintondemand.co/blog/print-on-demand-samples-guide)
+- [Bella+Canvas 3001 & Gildan 18500 Print-on-Demand Costs](https://bestprintondemand.co/blog/bella-canvas-3001-and-gildan-18500-pod-costs)
+- [How to Connect Printify to Etsy & Shopify](https://bestprintondemand.co/blog/how-to-connect-printify-to-etsy-and-shopify)
