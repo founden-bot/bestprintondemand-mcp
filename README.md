@@ -140,3 +140,6 @@ MIT for client configuration and documentation in this repository. Public pricin
 - [DTG vs DTF vs Embroidery in Print on Demand (Costs & Durability)](https://bestprintondemand.co/blog/dtg-vs-dtf-vs-embroidery-print-on-demand)
 - [Teelaunch vs Printify, Printful & CustomCat (Live US Costs & Margins)](https://bestprintondemand.co/blog/teelaunch-vs-printify-and-printful)
 - [Best Print-on-Demand Stack for Etsy, Shopify & TikTok Shop](https://bestprintondemand.co/blog/best-etsy-and-shopify-pod-tools)
+- [Etsy Print-on-Demand Fee & Profit Calculator (6.5% + Offsite Ads 15%/12%)](https://bestprintondemand.co/etsy-print-on-demand-calculator)
+- [Shopify Print-on-Demand Fee & Profit Calculator (2.9% + $0.30 & ROAS)](https://bestprintondemand.co/shopify-print-on-demand-calculator)
+- [TikTok Shop Print-on-Demand Fee & Profit Calculator (6%/8% & US SLA)](https://bestprintondemand.co/tiktok-shop-profit-calculator)
