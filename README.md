@@ -83,3 +83,5 @@ MIT for client configuration and documentation in this repository. Public pricin
 - [Best Print on Demand for WooCommerce, Wix & Squarespace](https://bestprintondemand.co/blog/print-on-demand-for-woocommerce-and-wix)
 - [Best Print on Demand for Embroidery & All-Over Print (AOP)](https://bestprintondemand.co/blog/best-print-on-demand-for-all-over-print-and-embroidery)
 - [Interactive Print-on-Demand Profit Calculator (17 Products x 7 Channels)](https://bestprintondemand.co/print-on-demand-profit-calculator)
+- [Printify Premium vs Printful Growth vs CustomCat PRO (Break-Even Math)](https://bestprintondemand.co/blog/printify-premium-vs-printful-growth)
+- [Best Print on Demand for UK & Europe (Local Fulfillment, VAT & GPSR)](https://bestprintondemand.co/blog/best-print-on-demand-for-uk-and-europe)
