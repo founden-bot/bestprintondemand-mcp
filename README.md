@@ -110,3 +110,10 @@ MIT for client configuration and documentation in this repository. Public pricin
 - [Printify Promo Code & Premium Discount Guide](https://bestprintondemand.co/blog/printify-promo-code-and-discounts)
 - [Printful Promo Code, Sample Discount & Growth Guide](https://bestprintondemand.co/blog/printful-promo-code-and-discounts)
 - [Gelato Promo Code & 30% First-Sample Discount Guide](https://bestprintondemand.co/blog/gelato-promo-code-and-sample-discount)
+
+### Latest Supplier & Promo Guides
+- [CustomCat Promo Code & PRO Plan Discount Guide](https://bestprintondemand.co/blog/customcat-promo-code-and-pro-discount)
+- [Tapstitch Promo Code, Welcome Offer & Streetwear Discounts](https://bestprintondemand.co/blog/tapstitch-promo-code-and-welcome-offer)
+- [Best Redbubble & TeePublic Alternatives (Higher Margins)](https://bestprintondemand.co/blog/redbubble-and-teepublic-alternatives)
+- [Printful vs CustomCat (Live US Costs & DIGISOFT)](https://bestprintondemand.co/blog/printful-vs-customcat)
+- [Sellfy vs Shopify for Print on Demand](https://bestprintondemand.co/blog/sellfy-vs-shopify-for-print-on-demand)
