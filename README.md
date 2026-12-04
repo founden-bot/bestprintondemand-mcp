@@ -85,3 +85,10 @@ MIT for client configuration and documentation in this repository. Public pricin
 - [Interactive Print-on-Demand Profit Calculator (17 Products x 7 Channels)](https://bestprintondemand.co/print-on-demand-profit-calculator)
 - [Printify Premium vs Printful Growth vs CustomCat PRO (Break-Even Math)](https://bestprintondemand.co/blog/printify-premium-vs-printful-growth)
 - [Best Print on Demand for UK & Europe (Local Fulfillment, VAT & GPSR)](https://bestprintondemand.co/blog/best-print-on-demand-for-uk-and-europe)
+
+### Newest Live Buyer Guides (2026-2027)
+
+- [Printify vs Printful vs Gelato (3-Way Live Comparison)](https://bestprintondemand.co/blog/printify-vs-printful-vs-gelato)
+- [Printify Premium vs Printful Growth (Breakeven Math)](https://bestprintondemand.co/blog/printify-premium-vs-printful-growth)
+- [Best Print on Demand for UK & Europe (VAT & GPSR)](https://bestprintondemand.co/blog/best-print-on-demand-for-uk-and-europe)
+- [Best Print on Demand for Canada & Australia (Local Fulfillment)](https://bestprintondemand.co/blog/best-print-on-demand-for-canada-and-australia)
