@@ -102,3 +102,6 @@ MIT for client configuration and documentation in this repository. Public pricin
 - [Best Print on Demand for Creators, YouTubers & Merch](https://bestprintondemand.co/blog/best-print-on-demand-for-creators-and-merch)
 - [Best Eco-Friendly & Sustainable Print on Demand](https://bestprintondemand.co/blog/best-print-on-demand-for-eco-friendly-apparel)
 - [Best Print on Demand for Personalized Gifts (Etsy & Shopify)](https://bestprintondemand.co/blog/best-print-on-demand-for-personalized-gifts)
+- [Best Print on Demand for Fitness, Gym & Activewear](https://bestprintondemand.co/blog/best-print-on-demand-for-fitness-and-activewear)
+- [Best Print on Demand for Baby, Kids & Family Matching Apparel](https://bestprintondemand.co/blog/best-print-on-demand-for-baby-and-kids)
+- [Best Print on Demand for Pet Products & Custom Pet Portraits](https://bestprintondemand.co/blog/best-print-on-demand-for-pet-products)
