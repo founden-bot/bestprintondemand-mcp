@@ -143,3 +143,14 @@ MIT for client configuration and documentation in this repository. Public pricin
 - [Etsy Print-on-Demand Fee & Profit Calculator (6.5% + Offsite Ads 15%/12%)](https://bestprintondemand.co/etsy-print-on-demand-calculator)
 - [Shopify Print-on-Demand Fee & Profit Calculator (2.9% + $0.30 & ROAS)](https://bestprintondemand.co/shopify-print-on-demand-calculator)
 - [TikTok Shop Print-on-Demand Fee & Profit Calculator (6%/8% & US SLA)](https://bestprintondemand.co/tiktok-shop-profit-calculator)
+## 2026-2027 Live Calculators, Holiday Cutoffs & Open Datasets
+
+- **2027 POD Store Launch Cost & Stack Planner:** https://bestprintondemand.co/start-print-on-demand-2027
+- **2026 Holiday Shipping Deadlines:** https://bestprintondemand.co/holiday-deadlines
+- **Etsy vs Shopify Live Margin Comparison:** https://bestprintondemand.co/etsy-vs-shopify-print-on-demand
+- **TikTok Shop US Print-on-Demand Margins:** https://bestprintondemand.co/tiktok-shop-print-on-demand
+- **Verified POD Discounts & Paid Plan Breakeven:** https://bestprintondemand.co/print-on-demand-discounts
+- **Open Dataset (2026-12-05 snapshot, 334 offers, CC BY 4.0):**
+  - Hugging Face: https://huggingface.co/datasets/bestprintondemand/print-on-demand-costs
+  - Kaggle: https://www.kaggle.com/datasets/robinvale/print-on-demand-supplier-costs-us
+  - Zenodo DOI: https://doi.org/10.5281/zenodo.24854552
