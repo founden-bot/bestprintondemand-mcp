@@ -2,13 +2,20 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.bestprintondemand/print-on-demand-costs",
   "title": "BestPrintOnDemand",
-  "description": "Free, read-only US print-on-demand supplier cost comparisons (Printful, Printify, Gelato, CustomCat, Tapstitch): base costs, US shipping, Etsy/Shopify/TikTok Shop margins, price changes, 2026 holiday order deadlines, and delivery times.",
+  "description": "Live US print-on-demand supplier costs, shipping, Etsy/Shopify/TikTok profit & 2026 holiday cutoffs.",
   "version": "1.2.0",
-  "websiteUrl": "https://bestprintondemand.co/data",
+  "websiteUrl": "https://bestprintondemand.co/?utm_source=mcp-registry&utm_medium=listing&utm_campaign=mcp",
   "repository": {
     "url": "https://github.com/founden-bot/bestprintondemand-mcp",
     "source": "github"
   },
+  "icons": [
+    {
+      "src": "https://bestprintondemand.co/apple-icon",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
