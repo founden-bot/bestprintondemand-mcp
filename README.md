@@ -154,3 +154,10 @@ MIT for client configuration and documentation in this repository. Public pricin
   - Hugging Face: https://huggingface.co/datasets/bestprintondemand/print-on-demand-costs
   - Kaggle: https://www.kaggle.com/datasets/robinvale/print-on-demand-supplier-costs-us
   - Zenodo DOI: https://doi.org/10.5281/zenodo.24854552
+
+## New in v1.3.0: Global 5-Region SKU Margin Tool & 2027 Open Dataset
+
+- **New MCP Tool `compare_pod_sku_margin`** (REST alias: `GET https://bestprintondemand.co/api/v1/sku-margin`; Streamable HTTP alias: `https://bestprintondemand.co/api/mcp`): Compare live 2027 delivered costs (base + local/regional shipping), local fulfillment status, channel fees, net profit per order, margin %, and Break-Even ROAS across **6 core POD SKUs** (Gildan 5000, Bella+Canvas 3001, Gildan 18500 hoodie, 11oz ceramic mug, 18x24 framed poster, cotton tote) and **5 destination regions** (US, UK, EU, CA, AU) for Etsy, Etsy Offsite Ads, Shopify, TikTok Shop, and Sellfy.
+- **Interactive 5-Region SKU Matrix:** https://bestprintondemand.co/tools/sku-compare
+- **39 Q1 2027 Micro-Niche POD Launch Blueprints:** https://bestprintondemand.co/blueprints
+- **Open CC BY 4.0 2027 Global Delivered-Cost & Etsy/Shopify/TikTok Margin Dataset:** https://github.com/founden-bot/pod-delivered-costs-2027
