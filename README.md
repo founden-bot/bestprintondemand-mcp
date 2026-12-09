@@ -169,3 +169,11 @@ Explore the live interactive margin tables, 5-channel fee stress tests (Etsy, Et
 - **2027 Verified Promo Codes & Free-Trial Hub (22 active offers):** https://bestprintondemand.co/codes
 - **Core Product Hubs:** [Hoodies](https://bestprintondemand.co/margins/hoodies-2027) | [Bella+Canvas 3001](https://bestprintondemand.co/margins/bella-canvas-3001-2027) | [Canvas & Wall Art](https://bestprintondemand.co/margins/canvas-wall-art-2027) | [Phone Cases](https://bestprintondemand.co/margins/phone-cases-2027) | [Ceramic Mugs](https://bestprintondemand.co/margins/ceramic-mugs-2027) | [Tote Bags](https://bestprintondemand.co/margins/tote-bags-2027) | [Embroidery](https://bestprintondemand.co/margins/embroidery-2027) | [All-Over Print](https://bestprintondemand.co/margins/all-over-print-2027) | [Pet Products](https://bestprintondemand.co/margins/pet-products-2027)
 - **Regional & Channel Hubs:** [Etsy US](https://bestprintondemand.co/margins/etsy-us-delivered-margins-2027) | [Etsy UK (GBP)](https://bestprintondemand.co/margins/etsy-uk-delivered-margins-2027) | [Etsy EU (EUR)](https://bestprintondemand.co/margins/etsy-eu-delivered-margins-2027) | [Etsy Germany (DE)](https://bestprintondemand.co/margins/etsy-germany-delivered-margins-2027) | [Etsy Australia (AUD)](https://bestprintondemand.co/margins/etsy-australia-delivered-margins-2027) | [Shopify vs Etsy](https://bestprintondemand.co/margins/shopify-vs-etsy-pod-margins-2027)
+
+## New in v1.4.0: `calculate_pod_net_profit` Tool & Multi-Channel Calculator
+
+Compute per-unit net profit, net margin %, Break-Even ROAS, monthly & annual net profit, annual supplier margin savings, and annual Etsy-to-Shopify channel savings across **6 sales channels** (Etsy, Etsy 15% Offsite Ads, Shopify, TikTok Shop, Sellfy 0% fee) and **5 shipping regions** (US, UK, EU, DE, AU):
+
+- **MCP Tool:** `calculate_pod_net_profit` on `https://bestprintondemand.co/mcp` (`https://bestprintondemand.co/api/mcp`)
+- **Direct REST Endpoint:** `https://bestprintondemand.co/api/v1/net-profit?sku=unisex-tee&retail_price=28&channel=etsy&region=US&monthly_orders=60`
+- **Interactive Web Calculator:** https://bestprintondemand.co/tools/profit-calculator
