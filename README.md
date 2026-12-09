@@ -1,4 +1,4 @@
-# BestPrintOnDemand MCP Server (12 Live Tools, 2027)
+# BestPrintOnDemand MCP Server (13 Live Tools, 2027)
 
 [![BestPrintOnDemand MCP connector](https://glama.ai/mcp/connectors/co.bestprintondemand/print-on-demand-costs/badges/score.svg)](https://glama.ai/mcp/connectors/co.bestprintondemand/print-on-demand-costs)
 
@@ -27,7 +27,7 @@ Add this remote server entry to your MCP client configuration:
 }
 ```
 
-## Available Tools (12)
+## Available Tools (13)
 
 | Tool | REST Alias (`/api/v1`) | Description |
 | :--- | :--- | :--- |
@@ -40,12 +40,15 @@ Add this remote server entry to your MCP client configuration:
 | `get_product_profit_hub` | `GET /api/v1/product-profit-hub` | Live verified base cost, US & EU shipping, and Etsy/Shopify/TikTok net profit across 15 high-margin 2027 commercial POD product hubs (heavyweight hoodies, oversized tees, canvas wall art, mugs, embroidered hats, tumblers, stickers, and more). |
 | `calculate_marketplace_margin` | `GET /api/v1/marketplace-margin` | Line-by-line Etsy, Offsite Ads (15%/12%), Shopify, TikTok Shop (6%/8%), WooCommerce, Sellfy & Amazon listing/commission/processing fee breakdown + live Printify/Gelato/Printful net margin. |
 | `match_pod_fulfillment_supplier` | `GET /api/v1/supplier-matcher` | 4-step POD fulfillment supplier matcher ranking verified networks by market (US/EU/UK/Global), channel (Etsy/Shopify/TikTok/Woo), product specialty, and cost/speed/packaging priority. |
+| `calculate_pod_plan_breakeven` | `GET /api/v1/plan-breakeven` | Multi-product mix break-even calculator across Printify Premium, Printful Growth (incl. $12k/yr free unlock), and Gelato+ for any monthly mix of tees, hoodies, framed posters, and mugs. |
 | `get_price_changes` | `GET /api/v1/price-changes` | Attributed supplier price increases and reductions from hourly catalog readings. |
 | `get_holiday_deadlines` | `GET /api/v1/holiday-deadlines` | Published US holiday order cutoffs by supplier, product group, and shipping speed. |
 | `get_delivery_times` | `GET /api/v1/delivery-times` | Current production + shipping order-to-door timelines for standard and express US fulfillment. |
 
 ## Interactive 2027 Hubs & Calculators
 
+- **12 Marketplace Fee & Unit-Economics Guides:** https://bestprintondemand.co/fees
+- **Multi-Product POD Subscription Break-Even Calculator (`calculate_pod_plan_breakeven`):** https://bestprintondemand.co/tools/subscription-breakeven
 - **12 Fulfillment & Catalog Specialty Hubs:** https://bestprintondemand.co/fulfillment
 - **Interactive 4-Step POD Supplier Matcher (`match_pod_fulfillment_supplier`):** https://bestprintondemand.co/tools/supplier-matcher
 - **12 Platform-Integration & Fulfillment-Speed Hubs:** https://bestprintondemand.co/integrations
