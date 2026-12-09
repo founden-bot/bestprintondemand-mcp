@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use BestPrintOnDemand MCP or dataset outputs, please cite the dataset DOI below."
+title: "BestPrintOnDemand Remote MCP Server (v1.3.0)"
+version: "1.3.0"
+date-released: "2026-12-08"
+doi: "10.5281/zenodo.24989191"
+url: "https://bestprintondemand.co/mcp"
+repository-code: "https://github.com/founden-bot/bestprintondemand-mcp"
+license: "MIT"
+authors:
+  - name: "BestPrintOnDemand"
+    website: "https://bestprintondemand.co"
