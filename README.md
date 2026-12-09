@@ -1,4 +1,4 @@
-# BestPrintOnDemand MCP Server (10 Live Tools, 2027)
+# BestPrintOnDemand MCP Server (11 Live Tools, 2027)
 
 [![BestPrintOnDemand MCP connector](https://glama.ai/mcp/connectors/co.bestprintondemand/print-on-demand-costs/badges/score.svg)](https://glama.ai/mcp/connectors/co.bestprintondemand/print-on-demand-costs)
 
@@ -27,7 +27,7 @@ Add this remote server entry to your MCP client configuration:
 }
 ```
 
-## Available Tools (10)
+## Available Tools (11)
 
 | Tool | REST Alias (`/api/v1`) | Description |
 | :--- | :--- | :--- |
@@ -38,12 +38,15 @@ Add this remote server entry to your MCP client configuration:
 | `calculate_pod_net_profit` | `GET /api/v1/net-profit` | Multi-channel (Etsy, Etsy 15% Offsite Ads, Shopify, TikTok, Sellfy) x 5-region (US, UK, EU, DE, AU) net profit, Break-Even ROAS, and annual supplier/channel margin savings. |
 | `calculate_subscription_roi` | `GET /api/v1/subscription-roi` | Exact monthly order break-even volume and annual net savings for Printify Premium, Gelato+, Printful Growth, and Shopify Basic vs Etsy. |
 | `get_product_profit_hub` | `GET /api/v1/product-profit-hub` | Live verified base cost, US & EU shipping, and Etsy/Shopify/TikTok net profit across 15 high-margin 2027 commercial POD product hubs (heavyweight hoodies, oversized tees, canvas wall art, mugs, embroidered hats, tumblers, stickers, and more). |
+| `calculate_marketplace_margin` | `GET /api/v1/marketplace-margin` | Line-by-line Etsy, Offsite Ads (15%/12%), Shopify, TikTok Shop (6%/8%), WooCommerce, Sellfy & Amazon listing/commission/processing fee breakdown + live Printify/Gelato/Printful net margin. |
 | `get_price_changes` | `GET /api/v1/price-changes` | Attributed supplier price increases and reductions from hourly catalog readings. |
 | `get_holiday_deadlines` | `GET /api/v1/holiday-deadlines` | Published US holiday order cutoffs by supplier, product group, and shipping speed. |
 | `get_delivery_times` | `GET /api/v1/delivery-times` | Current production + shipping order-to-door timelines for standard and express US fulfillment. |
 
 ## Interactive 2027 Hubs & Calculators
 
+- **12 Platform-Integration & Fulfillment-Speed Hubs:** https://bestprintondemand.co/integrations
+- **Interactive Marketplace Fee & Net-Margin Calculator (`calculate_marketplace_margin`):** https://bestprintondemand.co/tools/marketplace-margin
 - **15 High-Margin 2027 Product Profit Hubs:** https://bestprintondemand.co/products/profit
 - **12 Head-to-Head Supplier & Channel Showdowns:** https://bestprintondemand.co/vs
 - **Printify Premium / Gelato+ / Shopify Break-Even ROI Calculator:** https://bestprintondemand.co/tools/subscription-roi
