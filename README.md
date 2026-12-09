@@ -177,3 +177,9 @@ Compute per-unit net profit, net margin %, Break-Even ROAS, monthly & annual net
 - **MCP Tool:** `calculate_pod_net_profit` on `https://bestprintondemand.co/mcp` (`https://bestprintondemand.co/api/mcp`)
 - **Direct REST Endpoint:** `https://bestprintondemand.co/api/v1/net-profit?sku=unisex-tee&retail_price=28&channel=etsy&region=US&monthly_orders=60`
 - **Interactive Web Calculator:** https://bestprintondemand.co/tools/profit-calculator
+## New in v1.4.0+ (2026-12-09): 9th Live MCP Tool, 12 Head-to-Head Showdowns & EU-VAT Hubs
+
+- **New MCP Tool & REST Endpoint (`calculate_subscription_roi` / `GET /api/v1/subscription-roi`):** Exact monthly order break-even volume and net annual savings for Printify Premium, Gelato+, Printful Growth, and Shopify Basic vs Etsy. Interactive calculator: https://bestprintondemand.co/tools/subscription-roi
+- **12 Head-to-Head Supplier & Channel Showdowns:** https://bestprintondemand.co/vs
+- **18-Blank Live Margin Catalog (US & EU, 1-Click CSV Export):** https://bestprintondemand.co/catalog (CSV/JSON snapshot in `data/2027-pod-blank-sku-margins.csv` & `.json`)
+- **Localized EU-VAT Hubs:** [Germany 19% MwSt (/de)](https://bestprintondemand.co/de) | [Spain 21% IVA (/es)](https://bestprintondemand.co/es) | [France 20% TVA (/fr)](https://bestprintondemand.co/fr) | [Netherlands 21% BTW (/nl)](https://bestprintondemand.co/nl)
