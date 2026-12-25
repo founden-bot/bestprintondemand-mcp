@@ -58,3 +58,15 @@ See all 34 live tools and schemas in [openapi.json](https://bestprintondemand.co
 ## License
 
 Data and API responses are published under CC BY 4.0 with attribution to BestPrintOnDemand (https://bestprintondemand.co).
+
+## Live Blank-SKU & Q1 2027 Profit Calculators (Web + Interactive MCP Cards)
+
+Six MCP tools (`get_product_costs`, `compare_suppliers`, `find_products`, `check_shop_listings`, `calculate_pod_net_profit`, and `plan_q1_seasonal_launch`) render interactive MCP App cards inside Claude and ChatGPT with direct links to live blank-SKU calculators:
+
+- [Multi-Channel 2027 POD Profit & ROAS Calculator (Etsy, Shopify, TikTok Shop, US/UK/EU/AU)](https://bestprintondemand.co/tools/profit-calculator?utm_source=github&utm_medium=readme&utm_campaign=mcp-q1-2027)
+- [Gildan 18000 Crewneck Profit Calculator (Valentine's & Q1 Bestseller)](https://bestprintondemand.co/gildan-18000-profit-calculator?utm_source=github&utm_medium=readme&utm_campaign=mcp-q1-2027)
+- [Comfort Colors 1717 & Heavyweight Streetwear Tee Calculator](https://bestprintondemand.co/comfort-colors-1717-profit-calculator?utm_source=github&utm_medium=readme&utm_campaign=mcp-q1-2027)
+- [Tapstitch Heavyweight Streetwear Profit Calculator](https://bestprintondemand.co/tapstitch-profit-calculator?utm_source=github&utm_medium=readme&utm_campaign=mcp-q1-2027)
+- [TikTok Shop US POD Profit Calculator (6% & 8% Fee Check)](https://bestprintondemand.co/tiktok-shop-profit-calculator?utm_source=github&utm_medium=readme&utm_campaign=mcp-q1-2027)
+- [Inkthreadable UK & 20% VAT Profit Calculator (GBP)](https://bestprintondemand.co/inkthreadable-profit-calculator?utm_source=github&utm_medium=readme&utm_campaign=mcp-q1-2027)
+- [Q1 2027 Seasonal Launch & Shipping-SLA Margin Planner](https://bestprintondemand.co/tools/seasonal-launch-margin-planner?utm_source=github&utm_medium=readme&utm_campaign=mcp-q1-2027)
