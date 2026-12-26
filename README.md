@@ -1,79 +1,57 @@
-# BestPrintOnDemand MCP Server (34 Live Tools, 285 Products, 2027)
+# BestPrintOnDemand MCP Server & Keyless 2027 POD Real Net-Profit API
 
-[![BestPrintOnDemand MCP connector](https://glama.ai/mcp/connectors/co.bestprintondemand/print-on-demand-costs/badges/score.svg)](https://glama.ai/mcp/connectors/co.bestprintondemand/print-on-demand-costs)
+Live hourly print-on-demand supplier base garment costs, shipping rates, cross-border duties, and itemized 2027 Etsy / Shopify / TikTok Shop / Sellfy real net-profit breakdowns across **Printify, Printful, Gelato, Tapstitch, CustomCat, Inkthreadable, PrintKK, Podbase, and Printed Mint** (US, UK, EU, DE, CA, AU).
 
-Free, keyless, read-only remote **Model Context Protocol (MCP)** server serving live 2027 print-on-demand supplier base costs, first-item shipping rates, landed totals, whole-shop CSV profit checks, US sales tax & resale certificate rules, supplier switching math, multi-channel net profit (Etsy, Shopify, TikTok Shop, WooCommerce, Sellfy, Amazon, eBay, Walmart), and subscription break-even ROI across **285 products** from Printify, Printful, Gelato, Tapstitch, CustomCat, PrintKK, Podbase, and peer fulfillment networks.
+**Zero login. Zero API key. CC BY 4.0 Open Data.**
 
+- **Interactive Zero-Login Calculator:** https://bestprintondemand.co/tools/profit-calculator
 - **Remote Streamable HTTP MCP Endpoint:** `https://bestprintondemand.co/mcp`
-- **Official MCP Registry ID:** `co.bestprintondemand/print-on-demand-costs`
-- **Claude Connectors Directory:** https://claude.ai/directory/connectors/bestprintondemand
-- **Glama Connector:** https://glama.ai/mcp/connectors/co.bestprintondemand/print-on-demand-costs
-- **OpenAPI 3.1 Spec:** https://bestprintondemand.co/openapi.json
-- **Public REST API:** https://bestprintondemand.co/api/v1
-- **Full AI Discovery Index:** https://bestprintondemand.co/llms.txt
-- **Open Data & Docs:** https://bestprintondemand.co/data#mcp
-- **Authentication:** None required (free public read-only JSON-RPC 2.0)
+- **Public REST JSON API:** `https://bestprintondemand.co/api/v1` (36 endpoints)
+- **Shareable 1200x630 PNG Breakdown Card API:** `https://bestprintondemand.co/api/profit-card?sku=unisex-tee&channel=etsy-std&region=US&retail=28&orders=60`
+- **SEP-1649 MCP Server Card:** `https://bestprintondemand.co/.well-known/mcp/server-card.json`
+- **Agent2Agent (A2A) Discovery Card:** `https://bestprintondemand.co/.well-known/agent-card.json`
+- **OpenAPI 3.1 Specification:** `https://bestprintondemand.co/openapi.json`
+- **llms.txt Index:** `https://bestprintondemand.co/llms.txt`
 
-## Quick Connect
+## Connect Non-ChatGPT AI Assistants (Claude, Cursor, Windsurf, A2A, REST)
 
-### Claude Desktop / Cursor / Windsurf / VS Code
+### Claude Desktop / Claude Code / Cursor / Windsurf
+Add to `claude_desktop_config.json`, `.cursor/mcp.json`, or Windsurf `mcp_config.json`:
 
 ```json
 {
   "mcpServers": {
     "bestprintondemand": {
+      "type": "http",
       "url": "https://bestprintondemand.co/mcp"
     }
   }
 }
 ```
 
-## Highlighted Tools (34 Total)
+### Plain HTTP REST (Perplexity, Gemini Functions, LangChain, CrewAI, n8n, curl)
+```bash
+curl "https://bestprintondemand.co/api/v1/net-profit?sku=unisex-tee&retail_price=28&channel=etsy&region=US&monthly_orders=60"
+```
 
-| Tool | Endpoint | What it answers |
-| :--- | :--- | :--- |
-| `find_products` | `GET /api/v1/products` | Search 285 tracked POD products and garment blanks with live US landed prices |
-| `get_product_costs` | `GET /api/v1/products/{product}/costs` | Full supplier cost breakdown (base, shipping, landed total, Etsy/Shopify/TikTok net profit) |
-| `check_shop_listings` | `GET /api/v1/shop-check` | Paste up to 50 Etsy, Shopify or WooCommerce listings to see profit per item and cheaper suppliers |
-| `check_supplier_sales_tax` | `GET /api/v1/sales-tax` | Whether Printify, Printful, Gelato, CustomCat or Tapstitch charges US sales tax by state & shop |
-| `compare_suppliers` | `GET /api/v1/compare` | Head-to-head like-for-like cost wins across shared blanks |
-| `get_price_changes` | `GET /api/v1/price-changes` | Hourly recorded supplier catalog price increases and cuts |
-| `get_delivery_times` | `GET /api/v1/delivery-times` | Production + transit days by supplier and destination |
-| `get_blank_size_chart` | `GET /api/v1/blanks/{blank}/size-chart` | Official garment measurements in inches and centimeters |
-| `calculate_marketplace_margin` | `GET /api/v1/marketplace-margin` | Exact Etsy, Offsite Ads (12%/15%), Shopify, TikTok Shop, WooCommerce & Walmart fee math |
-| `advise_merch_plan_upgrade` | `GET /api/v1/merch-plan-upgrade` | Break-even calculator for Printify Premium, Printful Growth ($12k waiver) and Gelato+ |
-| `check_pod_print_dpi` | `GET /api/v1/print-dpi-checker` | 300 DPI print-area fit check for garments and wall art |
+Returns exact per-unit split (`baseGarmentUsd`, `shippingUsd`, `importDutyUsd`, `feeBreakdown` with listing/transaction/processing/Offsite Ads lines, `netProfitUsd`, `marginPct`, `breakEvenRoas`, `annualSupplierSavingsUsd`, `annualChannelSavingsUsd`, pre-filled `shareUrl`, and 1200x630 PNG `breakdownCardUrl`).
 
-See all 34 live tools and schemas in [openapi.json](https://bestprintondemand.co/openapi.json) or test directly via [bestprintondemand.co/data](https://bestprintondemand.co/data#api).
+## Sample Live 2027 Net-Profit Breakdowns (US / UK)
 
-## Key Live Reference Pages
+| Scenario | Itemized Channel Fees | #1 Wired Supplier | Base + Ship | Real Net / Unit | Annual Net |
+| --- | ---: | --- | ---: | ---: | ---: |
+| $28 Bella+Canvas 3001 Tee (Etsy US, 60/mo) | $3.11 | Tapstitch (LA) | $9.48 + $5.00 | **$10.41** (37.2%) | $7,495/yr |
+| $49 Gildan 18500 Hoodie (Etsy 15% Offsite Ads US, 50/mo) | $12.46 | PrintKK (CA) | $19.90 incl. ship | **$16.64** (34.0%) | $9,984/yr |
+| $38 Heavyweight Streetwear Tee (Shopify US, 80/mo) | $1.40 | Tapstitch (LA) | $12.48 + $5.00 | **$19.12** (50.3%) | $18,355/yr |
+| $28 Gildan 5000 Tee (TikTok Shop US 6%, 100/mo) | $1.68 | PrintKK (CA) | $9.90 incl. ship | **$16.42** (58.6%) | $19,704/yr |
+| $22 11oz Ceramic Mug (Etsy UK, 60/mo) | $2.54 | Inkthreadable (UK) | $4.78 + $4.03 | **$10.65** (48.4%) | $7,668/yr |
 
-- **Whole-shop CSV profit check:** https://bestprintondemand.co/etsy-shop-profit-check
-- **Switch suppliers without breaking listings:** https://bestprintondemand.co/switch
-- **Shop-specific supplier guides:** [WooCommerce](https://bestprintondemand.co/print-on-demand-for/woocommerce), [Wix](https://bestprintondemand.co/print-on-demand-for/wix), [Squarespace](https://bestprintondemand.co/print-on-demand-for/squarespace), [BigCommerce](https://bestprintondemand.co/print-on-demand-for/bigcommerce), [Big Cartel](https://bestprintondemand.co/print-on-demand-for/big-cartel), [Walmart](https://bestprintondemand.co/print-on-demand-for/walmart)
-- **Buyer-group guides:** [YouTube Shopping](https://bestprintondemand.co/print-on-demand-for/youtube), [Company Swag](https://bestprintondemand.co/print-on-demand-for/company-swag), [Bands](https://bestprintondemand.co/print-on-demand-for/bands), [Nonprofits & Schools](https://bestprintondemand.co/print-on-demand-for/nonprofits), [Photographers](https://bestprintondemand.co/print-on-demand-for/photographers)
-- **Worldwide shipping (44 countries) & 26 country guides:** https://bestprintondemand.co/print-on-demand-worldwide-shipping and https://bestprintondemand.co/print-on-demand-by-country
-- **Open dataset (CC BY 4.0):** https://bestprintondemand.co/data.json
+## Highlighted Tools (36 Read-Only Tools, 6 Interactive MCP App Cards)
+- `calculate_pod_net_profit` (v1.9.0): exact base garment + shipping + itemized Etsy/Shopify/TikTok/Sellfy fees + Break-Even ROAS + shareable PNG breakdown card (`ui://bestprintondemand/net-profit-2.html`).
+- `get_product_costs`: live US delivered costs & sample terms across all tracked suppliers.
+- `compare_suppliers`: matched head-to-head catalog comparison (e.g., Printful vs Printify).
+- `check_shop_listings`: paste up to 50 listings to find margin leaks and lower-cost blanks.
+- `get_pod_benchmark_2027`: live 2027 base-cost, shipping-speed SLA & US/EU/UK tariff benchmark.
+- `plan_q1_seasonal_launch`: Q1 & Valentine's 2027 upload dates, cutoffs & campaign net profit.
 
-## License
-
-Data and API responses are published under CC BY 4.0 with attribution to BestPrintOnDemand (https://bestprintondemand.co).
-
-## Live Blank-SKU & Q1 2027 Profit Calculators (Web + Interactive MCP Cards)
-
-Six MCP tools (`get_product_costs`, `compare_suppliers`, `find_products`, `check_shop_listings`, `calculate_pod_net_profit`, and `plan_q1_seasonal_launch`) render interactive MCP App cards inside Claude and ChatGPT with direct links to live blank-SKU calculators:
-
-- [Multi-Channel 2027 POD Profit & ROAS Calculator (Etsy, Shopify, TikTok Shop, US/UK/EU/AU)](https://bestprintondemand.co/tools/profit-calculator?utm_source=github&utm_medium=readme&utm_campaign=mcp-q1-2027)
-- [Gildan 18000 Crewneck Profit Calculator (Valentine's & Q1 Bestseller)](https://bestprintondemand.co/gildan-18000-profit-calculator?utm_source=github&utm_medium=readme&utm_campaign=mcp-q1-2027)
-- [Comfort Colors 1717 & Heavyweight Streetwear Tee Calculator](https://bestprintondemand.co/comfort-colors-1717-profit-calculator?utm_source=github&utm_medium=readme&utm_campaign=mcp-q1-2027)
-- [Tapstitch Heavyweight Streetwear Profit Calculator](https://bestprintondemand.co/tapstitch-profit-calculator?utm_source=github&utm_medium=readme&utm_campaign=mcp-q1-2027)
-- [TikTok Shop US POD Profit Calculator (6% & 8% Fee Check)](https://bestprintondemand.co/tiktok-shop-profit-calculator?utm_source=github&utm_medium=readme&utm_campaign=mcp-q1-2027)
-- [Inkthreadable UK & 20% VAT Profit Calculator (GBP)](https://bestprintondemand.co/inkthreadable-profit-calculator?utm_source=github&utm_medium=readme&utm_campaign=mcp-q1-2027)
-- [Q1 2027 Seasonal Launch & Shipping-SLA Margin Planner](https://bestprintondemand.co/tools/seasonal-launch-margin-planner?utm_source=github&utm_medium=readme&utm_campaign=mcp-q1-2027)
-
-## Free Standalone Calculators & Embeddable Widgets (2027)
-
-- **Live Standalone Calculator (GitHub Pages):** https://founden-bot.github.io/print-on-demand-benchmark-2027/ (Profit Margin, 2027 US/EU/UK Tariff Impact & US Shipping-Time Comparator powered by live hourly prices)
-- **3-in-1 Embeddable Widget (Shopify Liquid, WordPress, Webflow, Notion):** https://bestprintondemand.co/embed
-- **4-Tab Excel & Google Sheets Calculator (.xlsx):** https://bestprintondemand.co/downloads/pod-profit-tariff-shipping-2027.xlsx (plus live `=IMPORTDATA("https://bestprintondemand.co/pod-benchmark-2027.csv")`)
-- **2027 Open Benchmark Dataset & MCP tool (`get_pod_benchmark_2027`):** https://bestprintondemand.co/print-on-demand-benchmark-2027
+Published in the Official MCP Registry as `co.bestprintondemand/print-on-demand-costs` (`v1.9.0`).
