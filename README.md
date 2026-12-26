@@ -55,3 +55,20 @@ Returns exact per-unit split (`baseGarmentUsd`, `shippingUsd`, `importDutyUsd`, 
 - `plan_q1_seasonal_launch`: Q1 & Valentine's 2027 upload dates, cutoffs & campaign net profit.
 
 Published in the Official MCP Registry as `co.bestprintondemand/print-on-demand-costs` (`v1.9.0`).
+
+## Agent Discovery & Registries
+
+- **Official MCP Registry:** `co.bestprintondemand/print-on-demand-costs` (v1.9.0)
+- **Glama:** https://glama.ai/mcp/connectors/co.bestprintondemand/print-on-demand-costs
+- **Agent Nexus:** https://agentnexus.app/registry/bestprintondemand-mcp
+- **A2A Agent Card:** https://bestprintondemand.co/.well-known/agent.json (submitted to A2A Registry)
+- **OpenAPI 3.2 Spec:** https://bestprintondemand.co/openapi.json
+
+## European Local-Fulfillment Editions & 2027 Supplier Awards
+
+- **Germany (DE):** https://bestprintondemand.co/de/printful-vs-printify
+- **France (FR):** https://bestprintondemand.co/fr/printful-vs-printify
+- **Spain (ES):** https://bestprintondemand.co/es/printful-vs-printify
+- **Netherlands (NL):** https://bestprintondemand.co/nl/printful-vs-printify
+- **Italy (IT):** https://bestprintondemand.co/it/printful-vs-printify
+- **2027 POD Supplier Awards & Free Badges:** https://bestprintondemand.co/print-on-demand-awards
