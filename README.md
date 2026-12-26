@@ -70,3 +70,10 @@ Six MCP tools (`get_product_costs`, `compare_suppliers`, `find_products`, `check
 - [TikTok Shop US POD Profit Calculator (6% & 8% Fee Check)](https://bestprintondemand.co/tiktok-shop-profit-calculator?utm_source=github&utm_medium=readme&utm_campaign=mcp-q1-2027)
 - [Inkthreadable UK & 20% VAT Profit Calculator (GBP)](https://bestprintondemand.co/inkthreadable-profit-calculator?utm_source=github&utm_medium=readme&utm_campaign=mcp-q1-2027)
 - [Q1 2027 Seasonal Launch & Shipping-SLA Margin Planner](https://bestprintondemand.co/tools/seasonal-launch-margin-planner?utm_source=github&utm_medium=readme&utm_campaign=mcp-q1-2027)
+
+## Free Standalone Calculators & Embeddable Widgets (2027)
+
+- **Live Standalone Calculator (GitHub Pages):** https://founden-bot.github.io/print-on-demand-benchmark-2027/ (Profit Margin, 2027 US/EU/UK Tariff Impact & US Shipping-Time Comparator powered by live hourly prices)
+- **3-in-1 Embeddable Widget (Shopify Liquid, WordPress, Webflow, Notion):** https://bestprintondemand.co/embed
+- **4-Tab Excel & Google Sheets Calculator (.xlsx):** https://bestprintondemand.co/downloads/pod-profit-tariff-shipping-2027.xlsx (plus live `=IMPORTDATA("https://bestprintondemand.co/pod-benchmark-2027.csv")`)
+- **2027 Open Benchmark Dataset & MCP tool (`get_pod_benchmark_2027`):** https://bestprintondemand.co/print-on-demand-benchmark-2027
