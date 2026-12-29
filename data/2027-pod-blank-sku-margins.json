@@ -240,7 +240,7 @@
     {
       "skuKey": "framed-poster",
       "productSlug": "framed-poster",
-      "name": "18x24 Framed Wall Art Poster",
+      "name": "Framed Poster, 11x14 in",
       "blank": "Wood Frame + Matte Paper",
       "category": "wall-art",
       "categoryLabel": "Wall Art",
@@ -269,7 +269,7 @@
     {
       "skuKey": "poster-matte",
       "productSlug": "poster-matte",
-      "name": "18x24 Matte Giclee Poster",
+      "name": "Matte Poster, 8x10 in",
       "blank": "Heavyweight Matte Paper",
       "category": "wall-art",
       "categoryLabel": "Wall Art",
@@ -298,8 +298,8 @@
     {
       "skuKey": "canvas",
       "productSlug": "canvas",
-      "name": "Stretched Gallery Canvas",
-      "blank": "16x20 Wood-Frame Canvas",
+      "name": "Stretched Canvas, 6x6 in",
+      "blank": "6x6 in Wood-Frame Canvas",
       "category": "wall-art",
       "categoryLabel": "Wall Art",
       "retailUsd": 64,
