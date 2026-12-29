@@ -36,6 +36,23 @@ curl "https://bestprintondemand.co/api/v1/net-profit?sku=unisex-tee&retail_price
 
 Returns exact per-unit split (`baseGarmentUsd`, `shippingUsd`, `importDutyUsd`, `feeBreakdown` with listing/transaction/processing/Offsite Ads lines, `netProfitUsd`, `marginPct`, `breakEvenRoas`, `annualSupplierSavingsUsd`, `annualChannelSavingsUsd`, pre-filled `shareUrl`, and 1200x630 PNG `breakdownCardUrl`).
 
+## January 2027 Live Printify vs. Printful vs. Gelato Profit Comparison (Verified Dec 29, 2026)
+
+Free-plan US delivered costs (blank + front print + US shipping) and net profit per order assuming free US shipping:
+
+| Product & Blank | Retail | Printify US | Printful US | Gelato US | Best Supplier | Etsy Net | Shopify Net | TikTok Shop Net |
+| --- | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: |
+| [Unisex Jersey Tee (Bella+Canvas 3001)](https://bestprintondemand.co/products/unisex-tee?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027-pod-launch) | $25.00 | $16.64 | $17.27 | $16.08 | **Gelato** | **$6.09** | **$7.89** | **$7.42** |
+| [Heavyweight Tee (Comfort Colors 1717)](https://bestprintondemand.co/products/heavyweight-tee?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027-pod-launch) | $30.00 | $18.00 | $20.95 | $20.78 | **Printify** | **$8.70** | **$10.83** | **$10.20** |
+| [Pullover Hoodie (Gildan 18500)](https://bestprintondemand.co/products/pullover-hoodie?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027-pod-launch) | $45.00 | $29.05 | $31.82 | $29.38 | **Printify** | **$11.22** | **$14.34** | **$13.25** |
+| [Crewneck Sweatshirt (Gildan 18000)](https://bestprintondemand.co/products/crewneck-sweatshirt?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027-pod-launch) | $38.00 | $27.06 | $28.36 | $24.26 | **Gelato** | **$9.68** | **$12.34** | **$11.46** |
+| [Ceramic Mug (11 oz)](https://bestprintondemand.co/products/mug-11oz?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027-pod-launch) | $18.00 | $12.71 | $13.16 | $13.15 | **Printify** | **$3.13** | **$4.47** | **$4.21** |
+| [Matte Poster (18x24)](https://bestprintondemand.co/products/poster-matte?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027-pod-launch) | $24.00 | $12.26 | $12.42 | $11.75 | **Gelato** | **$9.52** | **$11.25** | **$10.81** |
+| [Cotton Tote Bag](https://bestprintondemand.co/products/tote-bag?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027-pod-launch) | $20.00 | $15.02 | $15.27 | $15.42 | **Printify** | **$2.63** | **$4.10** | **$3.78** |
+
+- **Compare Live:** [Printify vs. Printful vs. Gelato](https://bestprintondemand.co/compare/printful-vs-printify-vs-gelato?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027-pod-launch) · [Printful vs. Printify](https://bestprintondemand.co/blog/printful-vs-printify?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027-pod-launch) · [Etsy vs. Shopify POD](https://bestprintondemand.co/etsy-vs-shopify-print-on-demand?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027-pod-launch) · [TikTok Shop POD](https://bestprintondemand.co/tiktok-shop-print-on-demand?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027-pod-launch)
+- **Free Standalone Calculator & Sheet:** [GitHub Pages Calculator](https://founden-bot.github.io/print-on-demand-benchmark-2027/) · [Excel/Google Sheets Workbook (.xlsx)](https://founden-bot.github.io/print-on-demand-benchmark-2027/2027-pod-profit-calculator-etsy-shopify-tiktok.xlsx)
+
 ## Sample Live 2027 Net-Profit Breakdowns (US / UK)
 
 | Scenario | Itemized Channel Fees | #1 Wired Supplier | Base + Ship | Real Net / Unit | Annual Net |
