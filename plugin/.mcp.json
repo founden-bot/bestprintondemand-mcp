@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bestprintondemand": {
+      "type": "http",
+      "url": "https://bestprintondemand.co/mcp"
+    }
+  }
+}

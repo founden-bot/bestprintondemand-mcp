@@ -1,0 +1,22 @@
+{
+  "name": "bestprintondemand",
+  "displayName": "BestPrintOnDemand",
+  "version": "1.0.0",
+  "description": "Compare live print-on-demand supplier base costs, shipping rates, and net profit after Etsy, Shopify, and TikTok Shop fees across Printify, Printful, Gelato, and more, with no account required.",
+  "author": {
+    "name": "BestPrintOnDemand"
+  },
+  "homepage": "https://bestprintondemand.co",
+  "privacyPolicyUrl": "https://bestprintondemand.co/legal/privacy",
+  "license": "MIT",
+  "keywords": [
+    "print-on-demand",
+    "etsy",
+    "shopify",
+    "printify",
+    "printful",
+    "gelato",
+    "profit",
+    "ecommerce"
+  ]
+}
