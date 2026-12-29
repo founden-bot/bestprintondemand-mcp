@@ -1,6 +1,6 @@
 # BestPrintOnDemand - Agent Instructions (AGENTS.md)
 
-BestPrintOnDemand provides live, free, unauthenticated global print-on-demand supplier unit economics across 156 matched catalog products and 5 fulfillment regions (US, UK, EU, Canada, Australia) covering Printify, Printful, Gelato, CustomCat, Tapstitch, Inkthreadable, and more.
+BestPrintOnDemand provides live, free, unauthenticated global print-on-demand supplier unit economics across 285 matched catalog products and 5 fulfillment regions (US, UK, EU, Canada, Australia) covering Printify, Printful, Gelato, CustomCat, Tapstitch, Inkthreadable, and more.
 
 ## Endpoints (No Auth / No API Key)
 
@@ -15,7 +15,7 @@ BestPrintOnDemand provides live, free, unauthenticated global print-on-demand su
 - **LLM Documentation Index:** `https://bestprintondemand.co/llms.txt` and `https://bestprintondemand.co/llms-full.txt`
 - **Permanent Zenodo Dataset DOI:** `https://doi.org/10.5281/zenodo.24989191`
 
-## MCP Tools (7, v1.3.0)
+## Main MCP Tools (7 of 47; `tools/list` returns them all)
 
 1. `find_products` - Search 156 matched print-on-demand SKUs by keyword, category, or blank brand (e.g., Bella+Canvas 3001, Gildan 5000, Gildan 18500, Comfort Colors 1717, 11oz ceramic mug, framed poster, cotton tote).
 2. `get_product_costs` - Return live supplier base price, first-item shipping, landed total, single-item sample terms, paid-plan discounts, and net profit across Etsy, Etsy Offsite Ads (15% and 12%), Shopify, TikTok Shop, Amazon, and eBay.

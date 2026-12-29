@@ -13,7 +13,38 @@ Live hourly print-on-demand supplier base garment costs, shipping rates, cross-b
 - **OpenAPI 3.1 Specification:** `https://bestprintondemand.co/openapi.json`
 - **llms.txt Index:** `https://bestprintondemand.co/llms.txt`
 
-## Connect Non-ChatGPT AI Assistants (Claude, Cursor, Windsurf, A2A, REST)
+## Install in Claude, Gemini and other assistants
+
+**Claude Code and Cowork** (the tools plus two skills for sellers):
+
+```
+/plugin marketplace add founden-bot/bestprintondemand-mcp
+/plugin install bestprintondemand@bestprintondemand
+```
+
+**Claude on the web and in the app:** [BestPrintOnDemand in Claude's directory](https://claude.ai/directory/connectors/bestprintondemand)
+
+**Gemini CLI:**
+
+```
+gemini extensions install https://github.com/founden-bot/bestprintondemand-mcp
+```
+
+**Any assistant that takes agent skills** (Cursor, Copilot, Windsurf, Codex and others):
+
+```
+npx skills add founden-bot/bestprintondemand-mcp
+```
+
+Then ask, for example:
+
+- "I want to start a print-on-demand shop on Etsy with $200. What does it take, and what would each sale leave me?"
+- "Who is cheapest for a Bella+Canvas 3001 shipped in the US, and what do I keep at $25 on Etsy?"
+- "Here are my listings with their prices. Which ones earn too little?"
+
+The plugin only reads published prices. It places no orders, needs no account and saves nothing you ask. It is free: some of the supplier links on the pages it points to are partner links, and we may earn a referral fee from them.
+
+## Connect the server by hand (Claude Desktop, Cursor, Windsurf, A2A, REST)
 
 ### Claude Desktop / Claude Code / Cursor / Windsurf
 Add to `claude_desktop_config.json`, `.cursor/mcp.json`, or Windsurf `mcp_config.json`:
@@ -63,7 +94,7 @@ Free-plan US delivered costs (blank + front print + US shipping) and net profit 
 | $28 Gildan 5000 Tee (TikTok Shop US 6%, 100/mo) | $1.68 | PrintKK (CA) | $9.90 incl. ship | **$16.42** (58.6%) | $19,704/yr |
 | $22 11oz Ceramic Mug (Etsy UK, 60/mo) | $2.54 | Inkthreadable (UK) | $4.78 + $4.03 | **$10.65** (48.4%) | $7,668/yr |
 
-## Highlighted Tools (36 Read-Only Tools, 6 Interactive MCP App Cards)
+## Highlighted Tools (47 Read-Only Tools, 6 Interactive MCP App Cards)
 - `calculate_pod_net_profit` (v1.9.0): exact base garment + shipping + itemized Etsy/Shopify/TikTok/Sellfy fees + Break-Even ROAS + shareable PNG breakdown card (`ui://bestprintondemand/net-profit-2.html`).
 - `get_product_costs`: live US delivered costs & sample terms across all tracked suppliers.
 - `compare_suppliers`: matched head-to-head catalog comparison (e.g., Printful vs Printify).

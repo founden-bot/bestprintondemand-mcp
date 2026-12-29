@@ -1,0 +1,11 @@
+{
+  "name": "bestprintondemand",
+  "version": "1.0.0",
+  "description": "Live print-on-demand costs and profit for Etsy, Shopify and TikTok Shop sellers: Printify, Printful, Gelato and more, with shipping and shop fees.",
+  "mcpServers": {
+    "bestprintondemand": {
+      "httpUrl": "https://bestprintondemand.co/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

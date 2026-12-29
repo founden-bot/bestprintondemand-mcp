@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "bestprintondemand",
+  "displayName": "BestPrintOnDemand",
+  "version": "1.0.0",
+  "description": "For people who sell printed shirts, mugs and posters on Etsy, Shopify or TikTok Shop, or want to start: what a product costs to make and ship at Printify, Printful, Gelato and more, what a sale leaves after fees, and which listings earn too little. Live supplier prices, no account.",
+  "author": {
+    "name": "BestPrintOnDemand",
+    "url": "https://bestprintondemand.co"
+  },
+  "homepage": "https://bestprintondemand.co/support",
+  "repository": "https://github.com/founden-bot/bestprintondemand-mcp",
+  "license": "MIT",
+  "keywords": [
+    "print-on-demand",
+    "etsy",
+    "shopify",
+    "printify",
+    "printful",
+    "gelato",
+    "profit",
+    "ecommerce"
+  ],
+  "privacyPolicyUrl": "https://bestprintondemand.co/legal/privacy"
+}

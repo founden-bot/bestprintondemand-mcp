@@ -1,0 +1,17 @@
+{
+  "name": "bestprintondemand",
+  "description": "Live print-on-demand costs and profit for Etsy, Shopify and TikTok Shop sellers.",
+  "owner": {
+    "name": "BestPrintOnDemand",
+    "url": "https://bestprintondemand.co"
+  },
+  "plugins": [
+    {
+      "name": "bestprintondemand",
+      "source": "./",
+      "description": "What a printed product costs to make and ship at each supplier, what a sale leaves after shop fees, and which listings earn too little.",
+      "category": "business",
+      "keywords": ["print-on-demand", "etsy", "shopify", "printify", "printful", "gelato"]
+    }
+  ]
+}
