@@ -5,6 +5,9 @@ Live hourly print-on-demand supplier base garment costs, shipping rates, cross-b
 **Zero login. Zero API key. CC BY 4.0 Open Data.**
 
 - **Interactive Zero-Login Calculator:** https://bestprintondemand.co/tools/profit-calculator
+- **January 2027 Etsy vs. Shopify POD Profit Guide:** https://bestprintondemand.co/etsy-vs-shopify-print-on-demand?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027-q1-launch
+- **Live Printful vs. Printify vs. Gelato Comparison:** https://bestprintondemand.co/compare/printful-vs-printify-vs-gelato?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027-q1-launch
+- **Free 2027 6-Tab Excel/Google Sheets Profit Sheet & PDF Kit:** https://github.com/founden-bot/print-on-demand-benchmark-2027/releases/tag/v2027.5-jan-seller-kit
 - **Remote Streamable HTTP MCP Endpoint:** `https://bestprintondemand.co/mcp`
 - **Public REST JSON API:** `https://bestprintondemand.co/api/v1` (36 endpoints)
 - **Shareable 1200x630 PNG Breakdown Card API:** `https://bestprintondemand.co/api/profit-card?sku=unisex-tee&channel=etsy-std&region=US&retail=28&orders=60`
