@@ -1,6 +1,6 @@
 # BestPrintOnDemand MCP Server & Keyless 2027 POD Real Net-Profit API
 
-Live hourly print-on-demand supplier base garment costs, shipping rates, cross-border duties, and itemized 2027 Etsy / Shopify / TikTok Shop / Sellfy real net-profit breakdowns across **Printify, Printful, Gelato, Tapstitch, CustomCat, Inkthreadable, PrintKK, Podbase, and Printed Mint** (US, UK, EU, DE, CA, AU).
+Live hourly print-on-demand supplier base garment costs, shipping rates, cross-border duties, and itemized 2027 Etsy / Shopify / TikTok Shop / Sellfy real net-profit breakdowns across **Printify, Printful, Gelato, Yoycol, Tapstitch, CustomCat, Inkthreadable, PrintKK, Podbase, and Printed Mint** (US, UK, EU, DE, CA, AU).
 
 **Zero login. Zero API key. CC BY 4.0 Open Data.**
 
@@ -16,7 +16,26 @@ Live hourly print-on-demand supplier base garment costs, shipping rates, cross-b
 - **OpenAPI 3.1 Specification:** `https://bestprintondemand.co/openapi.json`
 - **llms.txt Index:** `https://bestprintondemand.co/llms.txt`
 
-## Install in Claude, Gemini and other assistants
+## Install in Grok, Grok Bot, Cursor, Claude, and Gemini
+
+**Grok & Grok Bot (Streamable HTTP MCP, keyless):**
+Connect directly to `https://bestprintondemand.co/mcp?source=grok` (no account or API key).
+
+**Cursor (Cursor Marketplace plugin or `.cursor/mcp.json`):**
+This repository ships `.cursor-plugin/plugin.json`, `.cursor-plugin/marketplace.json`, `mcp.json`, `assets/logo.svg`, and `skills/` for one-click install in Cursor Marketplace, or add to `.cursor/mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "bestprintondemand": {
+      "type": "http",
+      "url": "https://bestprintondemand.co/mcp?source=cursor"
+    }
+  }
+}
+```
+
+### Claude Code, Claude Directory, Gemini CLI & Agent Skills
 
 **Claude Code and Cowork** (the tools plus two skills for sellers):
 
