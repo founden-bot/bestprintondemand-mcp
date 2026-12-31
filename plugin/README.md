@@ -4,7 +4,7 @@ Connect Claude to BestPrintOnDemand to compare live print-on-demand garment base
 
 ## What this plugin includes
 
-- **Remote MCP server (`bestprintondemand`):** Public Streamable HTTP MCP server requiring no account and no API key, providing 47 read-only tools.
+- **Remote MCP server (`bestprintondemand`):** Public Streamable HTTP MCP server requiring no account and no API key, with read-only tools. Use `tools/list` for the current catalog.
 - **Skill (`compare-print-on-demand-suppliers`):** Guides Claude to check live supplier costs and shipping rates before quoting prices, compare matched blanks side by side, and calculate what a sale leaves after channel fees.
 - **Skill (`print-on-demand-shop`):** Guides Claude through planning a new print-on-demand shop, auditing existing listings for low margins, and pulling listing facts, return policies, and order deadlines from live data.
 
@@ -71,13 +71,16 @@ Connect Claude to BestPrintOnDemand to compare live print-on-demand garment base
 
 ### Seasonal planning and benchmarks
 
+- `compare_q1_pod_margins_and_fulfillment`: Compare profit, production times and estimated order deadlines for seasonal products.
+
 - `get_holiday_deadlines`: Retrieve holiday order cutoff dates by supplier and destination.
 - `plan_q1_seasonal_launch`: Plan Q1 and spring seasonal launch dates, shipping cutoffs, and campaign net profit.
 - `get_pod_benchmark_2027`: Access the 2027 base-cost, shipping-speed, and tariff benchmark dataset.
 
+Some of the links on BestPrintOnDemand are from our partners. We might earn a commission if you click one.
+
 ## Data handling and disclosures
 
 - **Minimal data sent:** Only the explicit product names, blank names, prices, countries, or store listing lines you ask to check are sent to the BestPrintOnDemand MCP server. No workspace files, code, or account credentials are transmitted.
-- **Read-only, no orders or advice:** All 47 tools are read-only. The plugin does not place orders, create supplier accounts, modify store listings, or provide tax, legal, or trademark advice.
-- **Affiliate disclosure:** Some of the supplier links on the pages returned by the service are partner links, and we may earn a commission if you click one, at no extra cost to the buyer.
+- **Read-only, no orders or advice:** All tools are read-only. The plugin does not place orders, create supplier accounts, modify store listings, or provide tax, legal, or trademark advice.
 - **Privacy, terms, and support:** The Privacy Policy, Terms of Service, and support contact are published on the BestPrintOnDemand website.

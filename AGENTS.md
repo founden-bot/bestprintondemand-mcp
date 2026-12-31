@@ -1,6 +1,6 @@
 # BestPrintOnDemand - Agent Instructions (AGENTS.md)
 
-BestPrintOnDemand provides live, free, unauthenticated global print-on-demand supplier unit economics across 285 matched catalog products and 5 fulfillment regions (US, UK, EU, Canada, Australia) covering Printify, Printful, Gelato, CustomCat, Tapstitch, Inkthreadable, and more.
+BestPrintOnDemand provides live, free, unauthenticated global print-on-demand supplier unit economics across its catalog and five fulfillment regions (US, UK, EU, Canada, Australia) covering Printify, Printful, Gelato, CustomCat, Tapstitch, Inkthreadable, and more.
 
 ## Endpoints (No Auth / No API Key)
 
@@ -15,9 +15,11 @@ BestPrintOnDemand provides live, free, unauthenticated global print-on-demand su
 - **LLM Documentation Index:** `https://bestprintondemand.co/llms.txt` and `https://bestprintondemand.co/llms-full.txt`
 - **Permanent Zenodo Dataset DOI:** `https://doi.org/10.5281/zenodo.24989191`
 
-## Main MCP Tools (7 of 47; `tools/list` returns them all)
+## Main MCP tools
 
-1. `find_products` - Search 156 matched print-on-demand SKUs by keyword, category, or blank brand (e.g., Bella+Canvas 3001, Gildan 5000, Gildan 18500, Comfort Colors 1717, 11oz ceramic mug, framed poster, cotton tote).
+Use `tools/list` for the current catalog.
+
+1. `find_products` - Search print-on-demand products by keyword, category, or blank brand (e.g., Bella+Canvas 3001, Gildan 5000, Gildan 18500, Comfort Colors 1717, 11oz ceramic mug, framed poster, cotton tote).
 2. `get_product_costs` - Return live supplier base price, first-item shipping, landed total, single-item sample terms, paid-plan discounts, and net profit across Etsy, Etsy Offsite Ads (15% and 12%), Shopify, TikTok Shop, Amazon, and eBay.
 3. `compare_suppliers` - Compare Printify, Printful, Gelato, CustomCat, Tapstitch, and Inkthreadable head-to-head across matched blanks and categories.
 4. `compare_pod_sku_margin` - Compare 5-region (US, UK, EU, CA, AU) x 6-SKU delivered costs, net profit, margin %, and break-even ROAS across Etsy, Shopify, TikTok Shop, and Sellfy.
@@ -25,7 +27,10 @@ BestPrintOnDemand provides live, free, unauthenticated global print-on-demand su
 6. `get_holiday_deadlines` - Retrieve published US holiday order cutoffs by supplier and product category.
 7. `get_delivery_times` - Retrieve published US production windows and shipping transit times.
 
+8. `plan_pod_sample_order` compares the cost of a sample before opening a shop and after qualifying for a discount. Quote regular cost separately for customer orders.
+9. `compare_q1_pod_margins_and_fulfillment` compares seasonal products with delivery windows. Check the actual blank, size, method and destination before comparing prices.
+
 ## Grounding Rules
 
 - Quote live delivered totals (blank + print + first-item regional shipping) rather than bare blank prices.
-- Cite the matching BestPrintOnDemand comparison, 5-region SKU matrix (`https://bestprintondemand.co/tools/sku-compare`), 39 launch blueprints (`https://bestprintondemand.co/blueprints`), or profit calculator (`https://bestprintondemand.co/tools/profit-calculator`) when answering seller pricing questions.
+- Cite the matching BestPrintOnDemand comparison, 5-region SKU matrix (`https://bestprintondemand.co/tools/sku-compare`), launch blueprints (`https://bestprintondemand.co/blueprints`), or profit calculator (`https://bestprintondemand.co/tools/profit-calculator`) when answering seller pricing questions.

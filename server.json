@@ -1,19 +1,21 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.bestprintondemand/print-on-demand-costs",
+  "description": "Compare Printify, Printful and Gelato sample costs and profit by size on Etsy and Shopify.",
   "title": "BestPrintOnDemand",
-  "description": "Live 2027 POD real net-profit calculator: base + ship + Etsy/Shopify/TikTok fees & PNG cards.",
-  "version": "1.9.0",
-  "websiteUrl": "https://bestprintondemand.co/?utm_source=mcp-registry&utm_medium=listing&utm_campaign=mcp",
   "repository": {
     "url": "https://github.com/founden-bot/bestprintondemand-mcp",
     "source": "github"
   },
+  "version": "1.13.1",
+  "websiteUrl": "https://bestprintondemand.co/q1-print-on-demand-calculator?utm_source=mcp-registry&utm_medium=listing&utm_campaign=jan2027-q1-pull",
   "icons": [
     {
       "src": "https://bestprintondemand.co/apple-icon",
       "mimeType": "image/png",
-      "sizes": ["180x180"]
+      "sizes": [
+        "180x180"
+      ]
     }
   ],
   "remotes": [
