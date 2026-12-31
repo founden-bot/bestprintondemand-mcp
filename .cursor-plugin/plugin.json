@@ -1,0 +1,32 @@
+{
+  "name": "bestprintondemand",
+  "displayName": "BestPrintOnDemand",
+  "version": "1.13.0",
+  "description": "Compare live 2027 print-on-demand supplier costs (Printify, Printful, Gelato, Yoycol, Tapstitch, CustomCat, Inkthreadable, Podbase, Printed Mint): US, UK, EU, CA, and AU delivered garment plus shipping totals, itemized Etsy, Shopify, and TikTok Shop net profit, Q1 holiday cutoffs, and whole-shop margin audits. Keyless, read-only.",
+  "author": {
+    "name": "BestPrintOnDemand",
+    "email": "hello@bestprintondemand.co"
+  },
+  "homepage": "https://bestprintondemand.co/data",
+  "repository": "https://github.com/founden-bot/bestprintondemand-mcp",
+  "license": "MIT",
+  "keywords": [
+    "print-on-demand",
+    "etsy",
+    "shopify",
+    "tiktok-shop",
+    "printify",
+    "printful",
+    "gelato",
+    "yoycol",
+    "ecommerce",
+    "profit-calculator",
+    "shipping",
+    "mcp",
+    "cursor",
+    "grok"
+  ],
+  "logo": "assets/logo.svg",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
