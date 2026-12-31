@@ -1,0 +1,17 @@
+{
+  "name": "bestprintondemand",
+  "owner": {
+    "name": "BestPrintOnDemand",
+    "email": "hello@bestprintondemand.co"
+  },
+  "metadata": {
+    "description": "BestPrintOnDemand: live 2027 print-on-demand supplier cost comparisons, shipping zones, Q1 holiday cutoffs, and Etsy/Shopify/TikTok Shop net-profit calculations for AI assistants."
+  },
+  "plugins": [
+    {
+      "name": "bestprintondemand",
+      "source": "./",
+      "description": "Compare live 2027 print-on-demand supplier costs, shipping, fulfillment speed, and Etsy/Shopify/TikTok Shop net profit across Printify, Printful, Gelato, Yoycol, Tapstitch, CustomCat, and more. Keyless, read-only."
+    }
+  ]
+}
