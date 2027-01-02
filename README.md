@@ -4,6 +4,16 @@ Live hourly print-on-demand supplier base garment costs, shipping rates, cross-b
 
 **Zero login. Zero API key. CC BY 4.0 Open Data.**
 
+
+## January 2027 Update: Live US, UK & EU Fulfillment Margins, Shipping Speeds & Group Orders
+
+Updated **January 2, 2027**: the remote MCP server (`https://bestprintondemand.co/mcp`) and keyless REST API (`/api/v1`) now cover live **US (USD), UK (GBP), and EU (EUR)** Q1 2027 fulfillment margins, monthly order volumes, business-day delivery speeds, Q1 seasonal cutoffs (Valentine's Day through Mother's Day), screen printing vs POD break-even (Vivid Customs live Gildan 5000 tiers from $8.50 at 12 shirts), and mixed-size club merch runs:
+
+- `compare_q1_pod_margins_and_fulfillment` (`GET /api/v1/q1-margin-fulfillment?region=UK&product=unisex-tee&monthly_orders=50`): live US/UK/EU base + shipping + import charges, Etsy/Shopify/TikTok Shop net profit per unit and per month, and stated business-day fulfillment speed.
+- `get_pod_benchmark_2027` (`GET /api/v1/benchmark-2027?section=summary`): 99 product types, 61 exact blanks, US shipping SLAs, 2027 US/UK/EU regional margins, and 2027 tariff rules.
+- `get_price_for_custom_team_or_event_shirts` (`GET /api/v1/group-order?product=t-shirts&quantity=30`): bulk POD vs screen printing break-even and club merch run splits.
+- Interactive calculators: [Q1 US/UK/EU Calculator](https://bestprintondemand.co/q1-print-on-demand-calculator?utm_source=github&utm_medium=mcp-readme&utm_campaign=q1-2027-offgoogle-dist) · [Screen Printing vs POD](https://bestprintondemand.co/screen-printing-vs-print-on-demand?utm_source=github&utm_medium=mcp-readme&utm_campaign=q1-2027-offgoogle-dist) · [Club Merch Run Planner](https://bestprintondemand.co/club-merch-run?utm_source=github&utm_medium=mcp-readme&utm_campaign=q1-2027-offgoogle-dist) · [2027 Benchmark Dataset](https://bestprintondemand.co/print-on-demand-benchmark-2027?utm_source=github&utm_medium=mcp-readme&utm_campaign=q1-2027-offgoogle-dist)
+
 - **Interactive Zero-Login Calculator:** https://bestprintondemand.co/tools/profit-calculator
 - **January 2027 Etsy vs. Shopify POD Profit Guide:** https://bestprintondemand.co/etsy-vs-shopify-print-on-demand?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027-q1-launch
 - **Live Printful vs. Printify vs. Gelato Comparison:** https://bestprintondemand.co/compare/printful-vs-printify-vs-gelato?utm_source=github&utm_medium=mcp-readme&utm_campaign=jan2027-q1-launch
